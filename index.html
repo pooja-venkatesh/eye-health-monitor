@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eye Health Monitor</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lottie -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="light">
+
+  <!-- HEADER -->
+  <header>
+    <h1 class="title">EYE HEALTH MONITOR</h1>
+
+    <div class="top-right">
+      <!-- THEME TOGGLE -->
+      <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-sun"></i>
+        <div class="toggle-ball"></div>
+        <i class="fas fa-moon"></i>
+      </div>
+
+      <!-- TIMER -->
+      <lottie-player
+        src="animations/timer.json"
+        class="timer-anim"
+        background="transparent"
+        loop
+        autoplay>
+      </lottie-player>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- LEFT ANIMATION -->
+    <div class="left">
+      <lottie-player
+        src="animations/student-writing.json"
+        class="study-anim"
+        background="transparent"
+        loop
+        autoplay>
+      </lottie-player>
+    </div>
+
+    <!-- CENTER CARDS -->
+    <div class="center">
+
+      <!-- SCREEN TIME -->
+      <div class="card">
+        <h2>SCREEN TIME</h2>
+
+        <div class="screen-timer" id="screenTime">
+          00:00:00
+        </div>
+
+        <p class="desc" id="screenDesc">
+          Screen time is within a healthy range.
+        </p>
+      </div>
+
+      <!-- EYE SCAN -->
+      <div class="card">
+        <h2>EYE BLINK SCAN</h2>
+
+        <button onclick="startEyeScan()">START EYE SCAN</button>
+
+        <p class="blink" id="blinkRate">Blink rate: --</p>
+
+        <p class="desc" id="blinkDesc">
+          Eye scan not started yet.
+        </p>
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
